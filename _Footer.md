@@ -1,3 +1,5 @@
- * Бош саҳифа
- * Ҳисобот
- * Об ҳаво маълумотлари
+
+***
+
+
+[Бош саҳифа](https://github.com/sherzodr/agriclimuz/wiki)
